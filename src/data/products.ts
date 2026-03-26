@@ -4,6 +4,7 @@ import productPerfume2 from "@/assets/product-perfume-2.jpg";
 import productCandle from "@/assets/product-candle.jpg";
 import productCream from "@/assets/product-cream.jpg";
 import productPerfume3 from "@/assets/product-perfume-3.jpg";
+import productGiftSet from "@/assets/product-gift-set.jpg";
 
 export type Product = {
   id: string;
