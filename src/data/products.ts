@@ -76,6 +76,16 @@ export const products: Product[] = [
     stock: 15,
     featured: true,
   },
+  {
+    id: "7",
+    name: "Bloom Essentials Gift Set",
+    description: "The perfect gift for the woman who has everything. Includes our bestselling Rosé Velvet mini, Golden Petal Body Oil sample, and Silk Touch Hand Crème.",
+    price: 195,
+    image: productGiftSet,
+    category: "Gift Set",
+    stock: 20,
+    featured: true,
+  },
 ];
 
 export const categories = ["All", "Perfume", "Body Oil", "Gift Set", "Candle", "Skincare"] as const;
